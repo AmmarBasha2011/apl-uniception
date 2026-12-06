@@ -1,0 +1,84 @@
+{
+ "lib": "uniception",
+ "top": "scripts",
+ "roots": [
+  "scripts"
+ ],
+ "title": "مكتبة uniception — مكتبة scripts للغة APL للغة APL",
+ "funcs": 24,
+ "consts": 10,
+ "mods": [
+  "scripts",
+  "scripts.constants",
+  "scripts.generate_html_from_json",
+  "scripts.scientific",
+  "scripts.sync_site_docs"
+ ],
+ "dropped_syntax": [],
+ "dropped_unresolved": [],
+ "names_preserved": 0,
+ "names_added": 34,
+ "names_published_name_taken": [],
+ "func_items": {
+  "سكريبتس_تزامن_سيت_دوكس_بارس_ارجس": "scripts.sync_site_docs.parse_args",
+  "سكريبتس_تزامن_سيت_دوكس_بيثون_تولس": "scripts.sync_site_docs.python_tools",
+  "سكريبتس_تزامن_سيت_دوكس_تزامن": "scripts.sync_site_docs.sync",
+  "سكريبتس_تزامن_سيت_دوكس_تشانجيد_باجيس": "scripts.sync_site_docs.changed_pages",
+  "سكريبتس_تزامن_سيت_دوكس_تشانجيد_تول_مودوليس": "scripts.sync_site_docs.changed_tool_modules",
+  "سكريبتس_تزامن_سيت_دوكس_تشانجيد_سيت_فيليس": "scripts.sync_site_docs.changed_site_files",
+  "سكريبتس_تزامن_سيت_دوكس_تول_دريفت": "scripts.sync_site_docs.tool_drift",
+  "سكريبتس_تزامن_سيت_دوكس_جديد_ينف_فارس": "scripts.sync_site_docs.new_env_vars",
+  "سكريبتس_تزامن_سيت_دوكس_جيت": "scripts.sync_site_docs.git",
+  "سكريبتس_تزامن_سيت_دوكس_حدّث_فيرسيون_بين": "scripts.sync_site_docs.update_version_pin",
+  "سكريبتس_تزامن_سيت_دوكس_ريسولف_بريفياوس_تاج": "scripts.sync_site_docs.resolve_previous_tag",
+  "سكريبتس_تزامن_سيت_دوكس_ريسولف_سيت_ريبو": "scripts.sync_site_docs.resolve_site_repo",
+  "سكريبتس_تزامن_سيت_دوكس_ريندير_ريبورت": "scripts.sync_site_docs.render_report",
+  "سكريبتس_تزامن_سيت_دوكس_ستامب_تشانجيد_باجيس": "scripts.sync_site_docs.stamp_changed_pages",
+  "سكريبتس_تزامن_سيت_دوكس_سيت_تولس": "scripts.sync_site_docs.site_tools",
+  "سكريبتس_تزامن_سيت_دوكس_كنون_تول_ناميس": "scripts.sync_site_docs.known_tool_names",
+  "سكريبتس_تزامن_سيت_دوكس_مين": "scripts.sync_site_docs.main",
+  "سكريبتس_تزامن_سيت_دوكس_نيدس_ريفيو": "scripts.sync_site_docs.needs_review",
+  "سكريبتس_تزامن_سيت_دوكس_وندوكومينتيد_عند_سيت": "scripts.sync_site_docs.undocumented_on_site",
+  "سكريبتس_جينيرات_هتمل_فروم_جسون_جينيرات_هتمل_فروم_جسون": "scripts.generate_html_from_json.generate_html_from_json",
+  "سكريبتس_جينيرات_هتمل_فروم_جسون_مين": "scripts.generate_html_from_json.main",
+  "سكريبتس_علمي_اقرأ_رجب_تكست": "scripts.scientific.read_rgb_txt",
+  "سكريبتس_علمي_بروسيس_ملف": "scripts.scientific.process_file",
+  "سكريبتس_علمي_عشري_رجب_إلى_صحيح": "scripts.scientific.float_rgb_to_int"
+ },
+ "const_items": {
+  "سكريبتس_تزامن_سيت_دوكس_SITE_REPO_ENV": "scripts.sync_site_docs.SITE_REPO_ENV",
+  "سكريبتس_تزامن_سيت_دوكس_TOOL_ينفينتوري_PAGE": "scripts.sync_site_docs.TOOL_INVENTORY_PAGE",
+  "سكريبتس_تزامن_سيت_دوكس_سيرفيك_ROUTE": "scripts.sync_site_docs.SERVICE_ROUTE",
+  "سكريبتس_تزامن_سيت_دوكس_يمبليسيت_TOOL_PARAM_سوفيكس": "scripts.sync_site_docs.IMPLICIT_TOOL_PARAM_SUFFIX",
+  "سكريبتس_كونستانتس_SPEC_فيرسيون": "scripts.constants.SPEC_VERSION",
+  "سكريبتس_كونستانتس_باكاج_NAME": "scripts.constants.PACKAGE_NAME",
+  "سكريبتس_كونستانتس_ديفيلوبمينت_ستاتوس": "scripts.constants.DEVELOPMENT_STATUS",
+  "سكريبتس_كونستانتس_كلينت_فيرسيون": "scripts.constants.CLIENT_VERSION",
+  "سكريبتس_كونستانتس_كوبيرنيتيس_برانتش": "scripts.constants.KUBERNETES_BRANCH",
+  "سكريبتس_كونستانتس_كوبيرنيتيس_كلينت_فيرسيون": "scripts.constants.KUBERNETES_CLIENT_VERSION"
+ },
+ "environment": {
+  "python": "3.10.12",
+  "packages": {
+   "scripts": {
+    "distributions": {
+     "proces": "0.1.7",
+     "workspace-mcp": "2.4.2",
+     "openshift": "0.13.2",
+     "paracelsus": "0.15.0",
+     "behavex": "4.6.9",
+     "palettable": "3.3.3"
+    },
+    "paths": 34
+   }
+  }
+ },
+ "path_delta_by_root": {
+  "scripts": {
+   "added": 34,
+   "removed": 20
+  }
+ },
+ "words_before": 20,
+ "words_after": 34
+}
