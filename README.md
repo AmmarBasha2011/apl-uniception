@@ -24,27 +24,41 @@ pip install uniception
 
 ## الكلمات اللي بتضيفها
 
-**20 عنصراً عربياً** (الدوال: 20، الثوابت: 0).
+**34 عنصراً عربياً** (الدوال: 24، الثوابت: 10).
 
 | الكلمة | تقابل في Python | النوع |
 |---|---|---|
-| `سكريبتس_بريبار_وفلين_ينستال_إنشاء_ريكويريمينتس_فيليس` | `scripts.prepare_offline_install.create_requirements_files` | دالة |
-| `سكريبتس_بريبار_وفلين_ينستال_إنشاء_وفلين_ريكويريمينتس` | `scripts.prepare_offline_install.create_offline_requirements` | دالة |
-| `سكريبتس_بريبار_وفلين_ينستال_إنشاء_وفلين_ينستالاتيون_فيليس` | `scripts.prepare_offline_install.create_offline_installation_files` | دالة |
-| `سكريبتس_بريبار_وفلين_ينستال_دونلود_وهيلس` | `scripts.prepare_offline_install.download_wheels` | دالة |
-| `سكريبتس_بريبار_وفلين_ينستال_مين` | `scripts.prepare_offline_install.main` | دالة |
-| `سكريبتس_تشيك_ديبيندينسيس_تشيك_ديبيندينسيس` | `scripts.check_dependencies.check_dependencies` | دالة |
-| `سكريبتس_تشيك_ديبيندينسيس_مين` | `scripts.check_dependencies.main` | دالة |
-| `سكريبتس_دونلود_تشيكبوينتس_مين` | `scripts.download_checkpoints.main` | دالة |
-| `سكريبتس_فاليدات_ينستالاتيون_تشيك_باكاج_ينستالاتيون` | `scripts.validate_installation.check_package_installation` | دالة |
-| `سكريبتس_فاليدات_ينستالاتيون_تشيك_ديبيندينسيس` | `scripts.validate_installation.check_dependencies` | دالة |
-| `سكريبتس_فاليدات_ينستالاتيون_تشيك_كروكو_روب` | `scripts.validate_installation.check_croco_rope` | دالة |
-| `سكريبتس_فاليدات_ينستالاتيون_تشيك_كودا_سوبورت` | `scripts.validate_installation.check_cuda_support` | دالة |
-| `سكريبتس_فاليدات_ينستالاتيون_تشيك_ملف_ستروكتور` | `scripts.validate_installation.check_file_structure` | دالة |
-| `سكريبتس_فاليدات_ينستالاتيون_تشيك_موديل_افيلابيليتي` | `scripts.validate_installation.check_model_availability` | دالة |
-| `سكريبتس_فاليدات_ينستالاتيون_مين` | `scripts.validate_installation.main` | دالة |
-| `سكريبتس_كونفيرت_دينو_إلى_معلومات_شارينج_جلب_بارسير` | `scripts.convert_dino_to_info_sharing.get_parser` | دالة |
-| `سكريبتس_كونفيرت_دينو_إلى_معلومات_شارينج_فيريفي` | `scripts.convert_dino_to_info_sharing.verify` | دالة |
-| `سكريبتس_كونفيرت_دينو_إلى_معلومات_شارينج_مين` | `scripts.convert_dino_to_info_sharing.main` | دالة |
-| `سكريبتس_ينستال_كروكو_روب_مين` | `scripts.install_croco_rope.main` | دالة |
-| `سكريبتس_ينستال_كروكو_روب_ينستال_كروكو_روب` | `scripts.install_croco_rope.install_croco_rope` | دالة |
+| `سكريبتس_تزامن_سيت_دوكس_بارس_ارجس` | `scripts.sync_site_docs.parse_args` | دالة |
+| `سكريبتس_تزامن_سيت_دوكس_بيثون_تولس` | `scripts.sync_site_docs.python_tools` | دالة |
+| `سكريبتس_تزامن_سيت_دوكس_تزامن` | `scripts.sync_site_docs.sync` | دالة |
+| `سكريبتس_تزامن_سيت_دوكس_تشانجيد_باجيس` | `scripts.sync_site_docs.changed_pages` | دالة |
+| `سكريبتس_تزامن_سيت_دوكس_تشانجيد_تول_مودوليس` | `scripts.sync_site_docs.changed_tool_modules` | دالة |
+| `سكريبتس_تزامن_سيت_دوكس_تشانجيد_سيت_فيليس` | `scripts.sync_site_docs.changed_site_files` | دالة |
+| `سكريبتس_تزامن_سيت_دوكس_تول_دريفت` | `scripts.sync_site_docs.tool_drift` | دالة |
+| `سكريبتس_تزامن_سيت_دوكس_جديد_ينف_فارس` | `scripts.sync_site_docs.new_env_vars` | دالة |
+| `سكريبتس_تزامن_سيت_دوكس_جيت` | `scripts.sync_site_docs.git` | دالة |
+| `سكريبتس_تزامن_سيت_دوكس_حدّث_فيرسيون_بين` | `scripts.sync_site_docs.update_version_pin` | دالة |
+| `سكريبتس_تزامن_سيت_دوكس_ريسولف_بريفياوس_تاج` | `scripts.sync_site_docs.resolve_previous_tag` | دالة |
+| `سكريبتس_تزامن_سيت_دوكس_ريسولف_سيت_ريبو` | `scripts.sync_site_docs.resolve_site_repo` | دالة |
+| `سكريبتس_تزامن_سيت_دوكس_ريندير_ريبورت` | `scripts.sync_site_docs.render_report` | دالة |
+| `سكريبتس_تزامن_سيت_دوكس_ستامب_تشانجيد_باجيس` | `scripts.sync_site_docs.stamp_changed_pages` | دالة |
+| `سكريبتس_تزامن_سيت_دوكس_سيت_تولس` | `scripts.sync_site_docs.site_tools` | دالة |
+| `سكريبتس_تزامن_سيت_دوكس_كنون_تول_ناميس` | `scripts.sync_site_docs.known_tool_names` | دالة |
+| `سكريبتس_تزامن_سيت_دوكس_مين` | `scripts.sync_site_docs.main` | دالة |
+| `سكريبتس_تزامن_سيت_دوكس_نيدس_ريفيو` | `scripts.sync_site_docs.needs_review` | دالة |
+| `سكريبتس_تزامن_سيت_دوكس_وندوكومينتيد_عند_سيت` | `scripts.sync_site_docs.undocumented_on_site` | دالة |
+| `سكريبتس_جينيرات_هتمل_فروم_جسون_جينيرات_هتمل_فروم_جسون` | `scripts.generate_html_from_json.generate_html_from_json` | دالة |
+| `سكريبتس_جينيرات_هتمل_فروم_جسون_مين` | `scripts.generate_html_from_json.main` | دالة |
+| `سكريبتس_علمي_اقرأ_رجب_تكست` | `scripts.scientific.read_rgb_txt` | دالة |
+| `سكريبتس_علمي_بروسيس_ملف` | `scripts.scientific.process_file` | دالة |
+| `سكريبتس_علمي_عشري_رجب_إلى_صحيح` | `scripts.scientific.float_rgb_to_int` | دالة |
+| `سكريبتس_تزامن_سيت_دوكس_SITE_REPO_ENV` | `scripts.sync_site_docs.SITE_REPO_ENV` | ثابت |
+| `سكريبتس_تزامن_سيت_دوكس_TOOL_ينفينتوري_PAGE` | `scripts.sync_site_docs.TOOL_INVENTORY_PAGE` | ثابت |
+| `سكريبتس_تزامن_سيت_دوكس_سيرفيك_ROUTE` | `scripts.sync_site_docs.SERVICE_ROUTE` | ثابت |
+| `سكريبتس_تزامن_سيت_دوكس_يمبليسيت_TOOL_PARAM_سوفيكس` | `scripts.sync_site_docs.IMPLICIT_TOOL_PARAM_SUFFIX` | ثابت |
+| `سكريبتس_كونستانتس_SPEC_فيرسيون` | `scripts.constants.SPEC_VERSION` | ثابت |
+| `سكريبتس_كونستانتس_باكاج_NAME` | `scripts.constants.PACKAGE_NAME` | ثابت |
+| `سكريبتس_كونستانتس_ديفيلوبمينت_ستاتوس` | `scripts.constants.DEVELOPMENT_STATUS` | ثابت |
+| `سكريبتس_كونستانتس_كلينت_فيرسيون` | `scripts.constants.CLIENT_VERSION` | ثابت |
+| `سكريبتس_كونستانتس_كوبيرنيتيس_برانتش` | `scripts.constants.KUBERNETES_BRANCH` | ثابت |
+| `سكريبتس_كونستانتس_كوبيرنيتيس_كلينت_فيرسيون` | `scripts.constants.KUBERNETES_CLIENT_VERSION` | ثابت |
