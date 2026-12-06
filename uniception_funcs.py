@@ -1,6 +1,6 @@
 """مولّد تلقائياً — مكتبة uniception لـ APL.
 
-مكتبة scripts للغة APL.
+مكتبة uniception — مكتبة scripts للغة APL للغة APL.
 
 كل الأسماء وُلّدت آلياً من معرّفات الحزمة الحقيقية scripts، وتُرجم كل اسم إلى مسار
 Python كامل. كل عنصر يشير إلى كائن Python حقيقي في الحزمة.
@@ -9,37 +9,51 @@ Python كامل. كل عنصر يشير إلى كائن Python حقيقي في �
 import re
 
 UNICEPTION_FUNCS = {
-    "سكريبتس_بريبار_وفلين_ينستال_إنشاء_ريكويريمينتس_فيليس": "scripts.prepare_offline_install.create_requirements_files",
-    "سكريبتس_بريبار_وفلين_ينستال_إنشاء_وفلين_ريكويريمينتس": "scripts.prepare_offline_install.create_offline_requirements",
-    "سكريبتس_بريبار_وفلين_ينستال_إنشاء_وفلين_ينستالاتيون_فيليس": "scripts.prepare_offline_install.create_offline_installation_files",
-    "سكريبتس_بريبار_وفلين_ينستال_دونلود_وهيلس": "scripts.prepare_offline_install.download_wheels",
-    "سكريبتس_بريبار_وفلين_ينستال_مين": "scripts.prepare_offline_install.main",
-    "سكريبتس_تشيك_ديبيندينسيس_تشيك_ديبيندينسيس": "scripts.check_dependencies.check_dependencies",
-    "سكريبتس_تشيك_ديبيندينسيس_مين": "scripts.check_dependencies.main",
-    "سكريبتس_دونلود_تشيكبوينتس_مين": "scripts.download_checkpoints.main",
-    "سكريبتس_فاليدات_ينستالاتيون_تشيك_باكاج_ينستالاتيون": "scripts.validate_installation.check_package_installation",
-    "سكريبتس_فاليدات_ينستالاتيون_تشيك_ديبيندينسيس": "scripts.validate_installation.check_dependencies",
-    "سكريبتس_فاليدات_ينستالاتيون_تشيك_كروكو_روب": "scripts.validate_installation.check_croco_rope",
-    "سكريبتس_فاليدات_ينستالاتيون_تشيك_كودا_سوبورت": "scripts.validate_installation.check_cuda_support",
-    "سكريبتس_فاليدات_ينستالاتيون_تشيك_ملف_ستروكتور": "scripts.validate_installation.check_file_structure",
-    "سكريبتس_فاليدات_ينستالاتيون_تشيك_موديل_افيلابيليتي": "scripts.validate_installation.check_model_availability",
-    "سكريبتس_فاليدات_ينستالاتيون_مين": "scripts.validate_installation.main",
-    "سكريبتس_كونفيرت_دينو_إلى_معلومات_شارينج_جلب_بارسير": "scripts.convert_dino_to_info_sharing.get_parser",
-    "سكريبتس_كونفيرت_دينو_إلى_معلومات_شارينج_فيريفي": "scripts.convert_dino_to_info_sharing.verify",
-    "سكريبتس_كونفيرت_دينو_إلى_معلومات_شارينج_مين": "scripts.convert_dino_to_info_sharing.main",
-    "سكريبتس_ينستال_كروكو_روب_مين": "scripts.install_croco_rope.main",
-    "سكريبتس_ينستال_كروكو_روب_ينستال_كروكو_روب": "scripts.install_croco_rope.install_croco_rope",
+    "سكريبتس_تزامن_سيت_دوكس_بارس_ارجس": "scripts.sync_site_docs.parse_args",
+    "سكريبتس_تزامن_سيت_دوكس_بيثون_تولس": "scripts.sync_site_docs.python_tools",
+    "سكريبتس_تزامن_سيت_دوكس_تزامن": "scripts.sync_site_docs.sync",
+    "سكريبتس_تزامن_سيت_دوكس_تشانجيد_باجيس": "scripts.sync_site_docs.changed_pages",
+    "سكريبتس_تزامن_سيت_دوكس_تشانجيد_تول_مودوليس": "scripts.sync_site_docs.changed_tool_modules",
+    "سكريبتس_تزامن_سيت_دوكس_تشانجيد_سيت_فيليس": "scripts.sync_site_docs.changed_site_files",
+    "سكريبتس_تزامن_سيت_دوكس_تول_دريفت": "scripts.sync_site_docs.tool_drift",
+    "سكريبتس_تزامن_سيت_دوكس_جديد_ينف_فارس": "scripts.sync_site_docs.new_env_vars",
+    "سكريبتس_تزامن_سيت_دوكس_جيت": "scripts.sync_site_docs.git",
+    "سكريبتس_تزامن_سيت_دوكس_حدّث_فيرسيون_بين": "scripts.sync_site_docs.update_version_pin",
+    "سكريبتس_تزامن_سيت_دوكس_ريسولف_بريفياوس_تاج": "scripts.sync_site_docs.resolve_previous_tag",
+    "سكريبتس_تزامن_سيت_دوكس_ريسولف_سيت_ريبو": "scripts.sync_site_docs.resolve_site_repo",
+    "سكريبتس_تزامن_سيت_دوكس_ريندير_ريبورت": "scripts.sync_site_docs.render_report",
+    "سكريبتس_تزامن_سيت_دوكس_ستامب_تشانجيد_باجيس": "scripts.sync_site_docs.stamp_changed_pages",
+    "سكريبتس_تزامن_سيت_دوكس_سيت_تولس": "scripts.sync_site_docs.site_tools",
+    "سكريبتس_تزامن_سيت_دوكس_كنون_تول_ناميس": "scripts.sync_site_docs.known_tool_names",
+    "سكريبتس_تزامن_سيت_دوكس_مين": "scripts.sync_site_docs.main",
+    "سكريبتس_تزامن_سيت_دوكس_نيدس_ريفيو": "scripts.sync_site_docs.needs_review",
+    "سكريبتس_تزامن_سيت_دوكس_وندوكومينتيد_عند_سيت": "scripts.sync_site_docs.undocumented_on_site",
+    "سكريبتس_جينيرات_هتمل_فروم_جسون_جينيرات_هتمل_فروم_جسون": "scripts.generate_html_from_json.generate_html_from_json",
+    "سكريبتس_جينيرات_هتمل_فروم_جسون_مين": "scripts.generate_html_from_json.main",
+    "سكريبتس_علمي_اقرأ_رجب_تكست": "scripts.scientific.read_rgb_txt",
+    "سكريبتس_علمي_بروسيس_ملف": "scripts.scientific.process_file",
+    "سكريبتس_علمي_عشري_رجب_إلى_صحيح": "scripts.scientific.float_rgb_to_int",
 }
 
 UNICEPTION_CONSTS = {
+    "سكريبتس_تزامن_سيت_دوكس_SITE_REPO_ENV": "scripts.sync_site_docs.SITE_REPO_ENV",
+    "سكريبتس_تزامن_سيت_دوكس_TOOL_ينفينتوري_PAGE": "scripts.sync_site_docs.TOOL_INVENTORY_PAGE",
+    "سكريبتس_تزامن_سيت_دوكس_سيرفيك_ROUTE": "scripts.sync_site_docs.SERVICE_ROUTE",
+    "سكريبتس_تزامن_سيت_دوكس_يمبليسيت_TOOL_PARAM_سوفيكس": "scripts.sync_site_docs.IMPLICIT_TOOL_PARAM_SUFFIX",
+    "سكريبتس_كونستانتس_SPEC_فيرسيون": "scripts.constants.SPEC_VERSION",
+    "سكريبتس_كونستانتس_باكاج_NAME": "scripts.constants.PACKAGE_NAME",
+    "سكريبتس_كونستانتس_ديفيلوبمينت_ستاتوس": "scripts.constants.DEVELOPMENT_STATUS",
+    "سكريبتس_كونستانتس_كلينت_فيرسيون": "scripts.constants.CLIENT_VERSION",
+    "سكريبتس_كونستانتس_كوبيرنيتيس_برانتش": "scripts.constants.KUBERNETES_BRANCH",
+    "سكريبتس_كونستانتس_كوبيرنيتيس_كلينت_فيرسيون": "scripts.constants.KUBERNETES_CLIENT_VERSION",
 }
 
-IMPORT_MODULES = ['scripts', 'scripts.check_dependencies', 'scripts.convert_dino_to_info_sharing', 'scripts.download_checkpoints', 'scripts.install_croco_rope', 'scripts.prepare_offline_install', 'scripts.validate_installation']
+IMPORT_MODULES = ['scripts', 'scripts.constants', 'scripts.generate_html_from_json', 'scripts.scientific', 'scripts.sync_site_docs']
 IMPORT_CHECK = r"(?<![\w.])(?:scripts)\."
 IMPORT_STATEMENT = "import " + ", ".join(IMPORT_MODULES)
 
 UNICEPTION_HELP = [
-    "# uniception - مكتبة scripts للغة APL",
+    "# uniception - مكتبة uniception — مكتبة scripts للغة APL للغة APL",
 ]
 
 _UNICEPTION_TOKEN = re.compile(
