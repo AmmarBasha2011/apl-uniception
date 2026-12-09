@@ -1,20 +1,20 @@
 {
-  "name": "uniception",
-  "package": "uniception",
-  "version": "1.0.0",
-  "title": "مكتبة uniception — مكتبة scripts للغة APL للغة APL",
-  "description": "مكتبة scripts للغة APL. كلمات عربية للغة APL تلف حزمة scripts.",
-  "entry": "uniception_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "uniception"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "uniception"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-uniception"
+ "name": "uniception",
+ "package": "uniception",
+ "version": "1.0.0",
+ "title": "مكتبة uniception للغة APL",
+ "description": "مكتبة scripts للغة APL. كلمات عربية للغة APL تلف حزمة scripts.",
+ "entry": "uniception_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "uniception"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "uniception"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-uniception"
 }
